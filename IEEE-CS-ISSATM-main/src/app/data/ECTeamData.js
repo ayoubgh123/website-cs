@@ -1,0 +1,57 @@
+const ECTeamData = [
+  {
+    name: "Ayoub Ghiloufi",
+    imageURL: "https://i.ibb.co/Kj1FFbBz/e39e7937-1f98-4960-ad92-f74dcaf575eb.jpg",
+    position: "ChairMan",
+    hasLinkedIn: true,
+    linkedInURL: "https://www.linkedin.com/in/ayoub-ghiloufi-6aa548357/",
+    hasGitHub: true,
+    gitHubURL: "https://github.com/ayoubgh123?tab=projects",
+    hasInstagram: true,
+    instagramURL: "https://www.instagram.com/ayoubgh123//",
+  },
+  {
+    name: "Omar Azyz Dkhil",
+    imageURL: "https://i.ibb.co/gb5C278V/1.jpg",
+    position: "Vice ChairMan",
+    hasLinkedIn: true,
+    linkedInURL: "https://www.instagram.com/its__azyz/",
+    hasGitHub: false,
+    gitHubURL: "",
+    hasInstagram: true,
+    instagramURL: "https://www.instagram.com/its__azyz/",
+  }, {
+    name: "Abir Saidani",
+    imageURL: "https://i.ibb.co/d9TCwxZ/4.jpg",
+    position: "General Secretary",
+    hasLinkedIn: false,
+    linkedInURL: "",
+    hasGitHub: false,
+    gitHubURL: "",
+    hasInstagram: true,
+    instagramURL: "https://www.instagram.com/abir.saidani.779/",
+  }, {
+    name: "Anas Rejab",
+    imageURL: "https://i.ibb.co/TBWM9QTj/2.jpg",
+    position: "WebMaster",
+    hasLinkedIn: false,
+    linkedInURL: "",
+    hasGitHub: false,
+    gitHubURL: "",
+    hasInstagram: true,
+    instagramURL: "https://www.instagram.com/amendridi12/",
+  }, {
+    name: "Mouhib Hmaidi",
+    imageURL: "https://i.ibb.co/hJwgx32G/3.jpg",
+    position: "Treasurer",
+    hasLinkedIn: false,
+    linkedInURL: "",
+    hasGitHub: false,
+    gitHubURL: "",
+    hasInstagram: true,
+    instagramURL: "https://www.instagram.com/abir.saidani.779/",
+  },
+
+]
+
+export default ECTeamData;
